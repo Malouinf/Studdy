@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Studdy",
+    "slug": "studdy",
+    "scheme": "oemp",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "fr.ouestmonpote.app"
+    },
+    "android": {
+      "package": "fr.ouestmonpote.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "Studdy",
+      "description": "Ton lycée, tes potes, tes révisions. Un espace pour avancer ensemble."
+    },
+    "plugins": [
+      "expo-status-bar",
+      "expo-font",
+      "expo-sharing"
+    ]
+  }
+}
